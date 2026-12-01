@@ -1,0 +1,15 @@
+/*
+!/.gitignore
+!/castle/
+/castle/*
+!/castle/matches.jsonl
+!/castle/anomalies.jsonl
+!/castle/decisions/
+/castle/decisions/*
+!/castle/decisions/*.jsonl
+!/ps/
+/ps/*
+!/ps/matches.jsonl
+!/ps/decisions/
+/ps/decisions/*
+!/ps/decisions/*.jsonl
