@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-02T21:18:09.004Z",
+  "ts": "2026-12-02T21:28:15.272Z",
   "started_at": "2026-12-02T20:10:49.777Z",
   "pid": 1433834,
   "version": {
@@ -19,6 +19,6 @@
     "puniu3mazi"
   ],
   "ps_connected": 2,
-  "active_matches": 1,
+  "active_matches": 0,
   "draining": false
 }
