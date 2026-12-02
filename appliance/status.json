@@ -1,0 +1,24 @@
+{
+  "ts": "2026-12-02T21:18:09.004Z",
+  "started_at": "2026-12-02T20:10:49.777Z",
+  "pid": 1433834,
+  "version": {
+    "binary_version": "0.2.0",
+    "engine_git_sha": "73a4dedb195c9967c9da81a4ecdd7b04f82aec50",
+    "policy_epoch": "policy-v8",
+    "castle_policy_epoch": "castle-policy-v8",
+    "target": "x86_64-unknown-linux-musl",
+    "target_cpu": "x86-64",
+    "binary_sha256": "d4a8fd430843f2e319ec1777d4dbca973c735ebd6ed5f1f8816d6f28a368c4b6"
+  },
+  "discord_enabled": true,
+  "discord_connected": true,
+  "discord_fatal": false,
+  "ps_accounts": [
+    "puniu3gati",
+    "puniu3mazi"
+  ],
+  "ps_connected": 2,
+  "active_matches": 1,
+  "draining": false
+}
