@@ -1,19 +1,19 @@
 {
-  "ts": "2026-12-04T20:58:16.825Z",
-  "started_at": "2026-12-04T15:35:35.400Z",
-  "pid": 1483762,
+  "ts": "2026-12-05T14:00:35.329Z",
+  "started_at": "2026-12-05T03:53:11.076Z",
+  "pid": 1501553,
   "version": {
     "binary_version": "0.2.0",
-    "engine_git_sha": "5a92d0bb255f4b26a73b1709c72dbebc1a913a00",
-    "policy_epoch": "policy-v10",
-    "castle_policy_epoch": "castle-policy-v10",
+    "engine_git_sha": "56ee894c4fc3e6c1cc4f4b3b7908dcfc86338780",
+    "policy_epoch": "policy-v13",
+    "castle_policy_epoch": "castle-policy-v13",
     "target": "x86_64-unknown-linux-musl",
     "target_cpu": "x86-64",
-    "binary_sha256": "3cd4cd3dbc01b6b93e539eae133a124ae34d896db98b1893e63e002accaa12ef"
+    "binary_sha256": "46d9a4ad027b7952fb05769eea363cd51f9a57ff7203f6348a5ef5bb25bccb71"
   },
   "discord_enabled": true,
   "discord_connected": true,
   "discord_fatal": false,
-  "active_matches": 0,
+  "active_matches": 1,
   "draining": false
 }
