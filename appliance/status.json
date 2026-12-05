@@ -1,19 +1,27 @@
 {
-  "ts": "2026-12-05T17:52:21.777Z",
-  "started_at": "2026-12-05T03:53:11.076Z",
-  "pid": 1501553,
+  "ts": "2026-12-05T23:03:16.913Z",
+  "started_at": "2026-12-05T20:42:08.263Z",
+  "pid": 1526684,
   "version": {
     "binary_version": "0.2.0",
-    "engine_git_sha": "56ee894c4fc3e6c1cc4f4b3b7908dcfc86338780",
+    "engine_git_sha": "32eba4a1fcc8ed614220b8cf1e6c5cf16cd85f8f",
     "policy_epoch": "policy-v13",
     "castle_policy_epoch": "castle-policy-v13",
     "target": "x86_64-unknown-linux-musl",
     "target_cpu": "x86-64",
-    "binary_sha256": "46d9a4ad027b7952fb05769eea363cd51f9a57ff7203f6348a5ef5bb25bccb71"
+    "binary_sha256": "72e20843663704def0f479eddcc0bd4c1ea7747acf988ebc09fb1b53818842cb"
   },
   "discord_enabled": true,
   "discord_connected": true,
   "discord_fatal": false,
-  "active_matches": 0,
-  "draining": false
+  "active_matches": 1,
+  "draining": false,
+  "recent_7d_stats": {
+    "window_days": 7,
+    "wins": 21,
+    "losses": 12,
+    "draws": 0,
+    "total": 33,
+    "label": "21勝12敗"
+  }
 }
