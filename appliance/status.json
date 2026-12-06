@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-06T00:03:37.788Z",
+  "ts": "2026-12-06T00:13:41.774Z",
   "started_at": "2026-12-05T20:42:08.263Z",
   "pid": 1526684,
   "version": {
@@ -18,10 +18,10 @@
   "draining": false,
   "recent_7d_stats": {
     "window_days": 7,
-    "wins": 31,
-    "losses": 16,
+    "wins": 32,
+    "losses": 17,
     "draws": 0,
-    "total": 47,
-    "label": "31勝16敗"
+    "total": 49,
+    "label": "32勝17敗"
   }
 }
