@@ -1,15 +1,15 @@
 {
-  "ts": "2026-12-11T21:06:50.047Z",
-  "started_at": "2026-12-06T08:15:48.202Z",
-  "pid": 1547775,
+  "ts": "2026-12-12T12:49:56.090Z",
+  "started_at": "2026-12-12T06:22:15.455Z",
+  "pid": 1848112,
   "version": {
     "binary_version": "0.2.0",
-    "engine_git_sha": "154330f885c7fa23c5dff4812f486cb8b8cda66b",
+    "engine_git_sha": "450f6522f6268e48152ba4cc485a556783220355",
     "policy_epoch": "policy-v13",
     "castle_policy_epoch": "castle-policy-v13",
     "target": "x86_64-unknown-linux-musl",
     "target_cpu": "x86-64",
-    "binary_sha256": "8019ec5b539a62d49be39dbae381b6287c383638b4062ed6e55fe10de06783d6"
+    "binary_sha256": "d6780642e54d3f860c4ec7ff165d3eeb48bddfef86d476455c7a275b6b872f3d"
   },
   "discord_enabled": true,
   "discord_connected": true,
@@ -18,19 +18,19 @@
   "draining": false,
   "recent_7d_stats": {
     "window_days": 7,
-    "wins": 109,
+    "wins": 112,
     "losses": 83,
     "draws": 0,
-    "total": 192,
-    "label": "109勝83敗"
+    "total": 195,
+    "label": "112勝83敗"
   },
   "refuge_sync": {
-    "last_synced_unix": 1796974200,
-    "last_synced_at": "2026-12-11T07:30:00.004Z",
-    "sha256": "ae369c11af897e7e43751ff744393e0bd4df45cfe73c9aaced8ae0c7e3786b83",
-    "size_bytes": 593796,
-    "row_count": 113,
+    "last_synced_unix": 1797060600,
+    "last_synced_at": "2026-12-12T07:30:00.455Z",
+    "sha256": "b905f4569ae3a4e8df4910e23e84ee50e65e7bc39a89d96998410782dd28277e",
+    "size_bytes": 603028,
+    "row_count": 114,
     "source_url": "https://docs.google.com/spreadsheets/d/1PoqjqpuSWO95Cx5-pOz4RpYDjLRqF-GPNplhYxOUlWg/export?format=csv",
-    "last_attempt_at": "2026-12-11T07:30:00.004Z"
+    "last_attempt_at": "2026-12-12T07:30:00.455Z"
   }
 }
