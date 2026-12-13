@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-13T08:45:59.900Z",
+  "ts": "2026-12-13T08:56:05.209Z",
   "started_at": "2026-12-12T06:22:15.455Z",
   "pid": 1848112,
   "version": {
@@ -18,11 +18,11 @@
   "draining": false,
   "recent_7d_stats": {
     "window_days": 7,
-    "wins": 113,
-    "losses": 77,
+    "wins": 114,
+    "losses": 78,
     "draws": 0,
-    "total": 190,
-    "label": "113勝77敗"
+    "total": 192,
+    "label": "114勝78敗"
   },
   "refuge_sync": {
     "last_synced_unix": 1797147001,
