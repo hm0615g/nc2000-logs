@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-13T07:25:50.572Z",
+  "ts": "2026-12-13T07:36:04.831Z",
   "started_at": "2026-12-12T06:22:15.455Z",
   "pid": 1848112,
   "version": {
@@ -14,23 +14,23 @@
   "discord_enabled": true,
   "discord_connected": true,
   "discord_fatal": false,
-  "active_matches": 0,
+  "active_matches": 1,
   "draining": false,
   "recent_7d_stats": {
     "window_days": 7,
-    "wins": 103,
+    "wins": 106,
     "losses": 75,
     "draws": 0,
-    "total": 178,
-    "label": "103勝75敗"
+    "total": 181,
+    "label": "106勝75敗"
   },
   "refuge_sync": {
-    "last_synced_unix": 1797060600,
-    "last_synced_at": "2026-12-12T07:30:00.455Z",
-    "sha256": "b905f4569ae3a4e8df4910e23e84ee50e65e7bc39a89d96998410782dd28277e",
-    "size_bytes": 603028,
-    "row_count": 114,
+    "last_synced_unix": 1797147001,
+    "last_synced_at": "2026-12-13T07:30:01.589Z",
+    "sha256": "4961b4a8949b6c11fe8b5d7a88d77425136a140e701f6f3c2816dd7e4cedabb7",
+    "size_bytes": 607003,
+    "row_count": 115,
     "source_url": "https://docs.google.com/spreadsheets/d/1PoqjqpuSWO95Cx5-pOz4RpYDjLRqF-GPNplhYxOUlWg/export?format=csv",
-    "last_attempt_at": "2026-12-12T07:30:00.455Z"
+    "last_attempt_at": "2026-12-13T07:30:01.589Z"
   }
 }
