@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-22T02:32:28.585Z",
+  "ts": "2026-12-22T03:03:02.438Z",
   "started_at": "2026-12-18T04:47:52.611Z",
   "pid": 2347199,
   "version": {
@@ -14,7 +14,7 @@
   "discord_enabled": true,
   "discord_connected": true,
   "discord_fatal": false,
-  "active_matches": 0,
+  "active_matches": 1,
   "draining": false,
   "recent_7d_stats": {
     "window_days": 7,
