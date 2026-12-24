@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-24T16:20:20.624Z",
+  "ts": "2026-12-24T16:30:29.334Z",
   "started_at": "2026-12-24T11:44:42.129Z",
   "pid": 3072507,
   "version": {
@@ -14,15 +14,15 @@
   "discord_enabled": true,
   "discord_connected": true,
   "discord_fatal": false,
-  "active_matches": 1,
+  "active_matches": 0,
   "draining": false,
   "recent_7d_stats": {
     "window_days": 7,
-    "wins": 91,
-    "losses": 72,
+    "wins": 92,
+    "losses": 74,
     "draws": 0,
-    "total": 163,
-    "label": "91勝72敗"
+    "total": 166,
+    "label": "92勝74敗"
   },
   "refuge_sync": {
     "last_synced_unix": 1798097413,
